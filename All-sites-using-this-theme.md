@@ -7,3 +7,5 @@ If your using this theme then please add a link to the wiki. Thanks!
 - [Amy MacKinnon](http://amy-mac.github.io)
 
 - [Mathieu Robardey](http://foohey.me)
+
+- [Fernando Mendes](http://smoothperry.github.io/blog/)
