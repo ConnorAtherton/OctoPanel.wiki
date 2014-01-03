@@ -11,3 +11,5 @@ If your using this theme then please add a link to the wiki. Thanks!
 - [Fernando Mendes](http://smoothperry.github.io/blog/)
 
 - [Liza Shulyayeva](http://liza.io)
+
+- [Omphe.com](http://omphe.com)
