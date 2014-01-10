@@ -8,7 +8,7 @@ If your using this theme then please add a link to the wiki. Thanks!
 
 - [Mathieu Robardey](http://foohey.me)
 
-- [Fernando Mendes](http://smoothperry.github.io/blog/)
+- [Fernando Mendes](http://frmendes.github.io/blog/)
 
 - [Liza Shulyayeva](http://liza.io)
 
