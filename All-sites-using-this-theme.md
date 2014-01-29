@@ -13,3 +13,5 @@ If your using this theme then please add a link to the wiki. Thanks!
 - [Liza Shulyayeva](http://liza.io)
 
 - [Omphe.com](http://omphe.com)
+
+- [山本りゅういち](http://r9y9.github.io/)
