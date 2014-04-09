@@ -17,3 +17,5 @@ If you're using this theme then please add a link to the wiki. Thanks!
 - [Neko250](http://neko250.github.io/)
 
 - [Mudassir Ali](http://blog.mudassirali.com/)
+
+- [James Drury](http://jdrur.com)
