@@ -11,3 +11,5 @@ If you're using this theme then please add a link to the wiki. Thanks!
 - [Quentin Rousseau](http://blog.quent.in/)
 
 - [Mudassir Ali](http://blog.mudassirali.com/)
+
+- [Zachary Sohovich](http://zacharysohovich.com/blog/)
